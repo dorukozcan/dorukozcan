@@ -12,7 +12,8 @@ I build the unglamorous middle of data products: the API that serves the model, 
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[Weather-Aware Travel Agent](https://github.com/dorukozcan/weather-aware-travel-agent)** | LangChain tool-calling agent on LLaMA 3.3 70B (Groq) that plans trips around the forecast; an LLM-as-judge critic grades every plan. [Live demo](https://huggingface.co/spaces/dorukozcan/travel-agent). | LangChain · Groq · Gradio · OpenWeatherMap |
+| **[Cookie Cats A/B Test](https://github.com/dorukozcan/cookie-cats-ab-test)** | A/B test of a mobile puzzle game's first gate (90,189 players): day-7 retention fell 0.82 pp with the gate at level 40 (p = 0.002). A data check found a sample ratio mismatch among players who never reached a gate. Decision memo in the README. | pandas · SciPy · bootstrap · Matplotlib |
+| **[Weather-Aware Travel Agent](https://github.com/dorukozcan/weather-aware-travel-agent)** | LangChain tool-calling agent on LLaMA 3.3 70B (Groq) that plans trips around the forecast; an LLM-as-judge critic grades every plan. | LangChain · Groq · Gradio · OpenWeatherMap |
 | **[Car Selection System](https://github.com/dorukozcan/car-selection-system)** | Capstone. Ranks 1,819 used cars on 18 criteria with CRITIC-weighted TOPSIS, cross-checked by VIKOR and MOORA; a YOLOv8n classifier recognises the brand from a photo (89.5% top-1, 11 brands). Four services in Docker Compose. | FastAPI · PostgreSQL · React · YOLOv8/ONNX · Docker |
 | **[Istanbul Apartment Price Prediction](https://github.com/dorukozcan/istanbul-apartment-price-prediction)** | Data mining over 24,767 listings: EDA, feature engineering, three-model benchmark. LightGBM: R² 0.85 (5-fold CV, log price), 21% MAPE on holdout. | pandas · scikit-learn · LightGBM |
 | **[Highly Available WordPress on AWS](https://github.com/dorukozcan/aws-highly-available-wordpress)** | Multi-AZ infrastructure: custom VPC, private RDS, golden AMI, ALB, Auto Scaling Group. | AWS · Nginx · Linux |
@@ -44,4 +45,4 @@ Responsive web and mobile interfaces from Figma designs with React and React Nat
 
 [LinkedIn](https://linkedin.com/in/doruk-ozcan) · [dorukozcan_@outlook.com](mailto:dorukozcan_@outlook.com)
 
-Open to new-grad software engineering, backend, data and AI engineering roles.
+Open to new-grad product, data and engineering roles, especially in mobile games.
