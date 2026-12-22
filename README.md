@@ -21,7 +21,7 @@ I like product questions that data can settle: what a game's continue offer actu
 | **[Weather-Aware Travel Agent](https://github.com/dorukozcan/weather-aware-travel-agent)** | LangChain tool-calling agent on GPT-OSS 120B (Groq) that plans trips around the forecast; an LLM-as-judge critic grades every plan. Gradio demo on Hugging Face Spaces. | LangChain · Groq · Gradio · OpenWeatherMap |
 | **[Puzzle Game Hub](https://github.com/dorukozcan/android-puzzle-game-hub)** | Native Android hub bundling ten mini-games behind one launcher. University team project. | Java · Android SDK |
 | **[Highly Available WordPress on AWS](https://github.com/dorukozcan/aws-highly-available-wordpress)** | Multi-AZ infrastructure: custom VPC, private RDS, golden AMI, Application Load Balancer, Auto Scaling Group. | AWS · Nginx · Linux |
-| **[P2P Encrypted Chat](https://github.com/dorukozcan/p2p-encrypted-chat)** | Serverless LAN chat: UDP peer discovery, direct TCP, Diffie-Hellman key exchange and AES-256. Co-authored course project. | Python · sockets · cryptography |
+| **[P2P Encrypted Chat](https://github.com/dorukozcan/p2p-encrypted-chat)** | Serverless LAN chat: UDP peer discovery, direct TCP and Diffie-Hellman key exchange. Co-authored course project; my co-author later rewrote it with AES-256. | Python · sockets · cryptography |
 | **[Readers-Writers Lock](https://github.com/dorukozcan/readers-writers-semaphore)** | Semaphore-based readers-writers lock, plus a starvation-free turnstile variant and a demo that measures the difference. | Java · concurrency |
 
 ## Experience
